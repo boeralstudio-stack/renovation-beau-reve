@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rénovation Beau-Rêve — Rénovation résidentielle | Longueuil</title>
+<meta name="description" content="Rénovation Beau-Rêve : rénovation clé en main, cuisines, salles de bain et agrandissements sur la Rive-Sud. Licence RBQ. Soumission gratuite en 24 h.">
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script>
+tailwind.config = { theme: { extend: {
+  colors: { ink:'#0F172A', ink2:'#1E293B', cream:'#FAF7F2', sand:'#F1EAE0', amber:'#EA580C', amberd:'#C2410C', slate:'#64748B' },
+  fontFamily: { display:['Outfit','sans-serif'], body:['Inter','sans-serif'] } } } }
+</script>
+<style>
+  html{scroll-behavior:smooth} body{font-family:'Inter',sans-serif} .font-display{font-family:'Outfit',sans-serif}
+  .hero-bg{background:radial-gradient(900px 500px at 80% -10%, rgba(234,88,12,.28), transparent 60%),radial-gradient(700px 500px at 0% 20%, rgba(56,189,248,.10), transparent 55%),#0F172A;}
+  .grid-overlay{background-image:linear-gradient(rgba(255,255,255,.04) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.04) 1px,transparent 1px);background-size:48px 48px}
+  .ph{background:linear-gradient(135deg,#1E293B,#334155)} .ph.after{background:linear-gradient(135deg,#EA580C,#F59E0B)} .ph.k{background:linear-gradient(135deg,#0F172A,#1E40AF)}
+  .reveal{opacity:0;transform:translateY(24px);transition:all .7s cubic-bezier(.16,1,.3,1)} .reveal.in{opacity:1;transform:none}
+  .card-hover{transition:transform .3s cubic-bezier(.16,1,.3,1),box-shadow .3s} .card-hover:hover{transform:translateY(-6px);box-shadow:0 24px 50px -20px rgba(15,23,42,.25)}
+</style>
+</head>
+<body class="bg-cream text-ink antialiased">
+<div class="bg-ink text-white text-[13px] text-center py-2 px-4 font-display">✦ Nouvelle version de votre site, proposée par <b>Boréal Studio</b> — conçue pour <b>Rénovation Beau-Rêve</b>.</div>
+
+<header class="sticky top-0 z-50 bg-cream/90 backdrop-blur border-b border-sand">
+  <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
+    <a href="#" class="flex items-center gap-2 font-display font-bold text-xl"><span class="inline-grid place-items-center w-9 h-9 rounded-lg bg-ink text-amber">BR</span>Rénovation Beau-Rêve</a>
+    <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-ink2">
+      <a href="#services" class="hover:text-amber transition">Services</a>
+      <a href="#realisations" class="hover:text-amber transition">Réalisations</a>
+      <a href="#processus" class="hover:text-amber transition">Processus</a>
+      <a href="#avis" class="hover:text-amber transition">Avis</a>
+    </nav>
+    <div class="flex items-center gap-3">
+      <a href="tel:+15147730709" class="hidden sm:block text-sm font-semibold">514 773-0709</a>
+      <a href="#soumission" class="bg-amber hover:bg-amberd text-white text-sm font-semibold px-4 py-2.5 rounded-lg transition shadow-lg shadow-amber/30">Soumission gratuite</a>
+    </div>
+  </div>
+</header>
+
+<section class="hero-bg text-white relative overflow-hidden">
+  <div class="absolute inset-0 grid-overlay opacity-60"></div>
+  <div class="max-w-6xl mx-auto px-5 py-20 md:py-28 relative grid md:grid-cols-2 gap-12 items-center">
+    <div>
+      <div class="inline-flex items-center gap-2 bg-white/10 border border-white/15 rounded-full px-3 py-1 text-xs font-medium mb-6"><span class="w-2 h-2 rounded-full bg-emerald-400"></span> Longueuil · Rive-Sud · Grand Montréal</div>
+      <h1 class="font-display font-extrabold text-4xl md:text-6xl leading-[1.05] tracking-tight">Votre rénovation clé en main,<br><span class="text-amber">du rêve à la réalité.</span></h1>
+      <p class="mt-6 text-lg text-slate-300 max-w-md">Cuisines, salles de bain, agrandissements et toitures sur la Rive-Sud. Un entrepreneur licencié RBQ qui livre ce qu'il promet.</p>
+      <div class="mt-8 flex flex-wrap gap-3">
+        <a href="#soumission" class="bg-amber hover:bg-amberd text-white font-semibold px-6 py-3.5 rounded-xl transition shadow-xl shadow-amber/30">Obtenir ma soumission gratuite</a>
+        <a href="#realisations" class="bg-white/10 hover:bg-white/15 border border-white/15 font-semibold px-6 py-3.5 rounded-xl transition">Voir nos réalisations</a>
+      </div>
+    </div>
+    <div class="relative">
+      <div class="ph k rounded-2xl aspect-[4/3] shadow-2xl flex items-end p-6"><span class="text-white/70 text-sm font-medium">[ Vos photos de réalisations ]</span></div>
+      <div class="absolute -bottom-6 -left-6 bg-white text-ink rounded-xl shadow-xl p-4 w-56 hidden sm:block">
+        <div class="flex items-center gap-1 text-amber text-sm">★★★★★</div>
+        <p class="text-sm mt-1 leading-snug">« Cuisine entièrement refaite, résultat magnifique et fidèle a… »</p>
+        <p class="text-xs text-slate-500 mt-1">— Cliente — Longueuil</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-ink2 text-slate-300">
+  <div class="max-w-6xl mx-auto px-5 py-5 flex flex-wrap items-center justify-center gap-x-10 gap-y-3 text-sm font-medium">
+      <span>✓ Licence RBQ 5731-7109-01</span>
+      <span>✓ Clé en main</span>
+      <span>✓ Cuisines &amp; salles de bain</span>
+      <span>✓ Agrandissements</span>
+      <span>✓ Soumission en 24 h</span>
+  </div>
+</section>
+
+<section id="services" class="max-w-6xl mx-auto px-5 py-20 md:py-24">
+  <div class="reveal max-w-2xl">
+    <p class="text-amber font-semibold text-sm tracking-wide uppercase">Nos services</p>
+    <h2 class="font-display font-bold text-3xl md:text-4xl mt-2">Tout pour transformer votre espace</h2>
+    <p class="text-slate mt-4">Une seule équipe, du plan à la finition. Vous évitez la coordination de plusieurs sous-traitants.</p>
+  </div>
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mt-12">
+    <div class="reveal card-hover bg-white rounded-2xl p-6 border border-sand">
+      <div class="w-12 h-12 rounded-xl bg-amber/10 text-amber grid place-items-center mb-4 font-display font-bold">1</div>
+      <h3 class="font-display font-semibold text-lg">Cuisines</h3>
+      <p class="text-sm text-slate mt-2">Armoires, comptoirs et finitions sur mesure pour le cœur de votre maison.</p>
+    </div>
+<div class="reveal card-hover bg-white rounded-2xl p-6 border border-sand">
+      <div class="w-12 h-12 rounded-xl bg-amber/10 text-amber grid place-items-center mb-4 font-display font-bold">2</div>
+      <h3 class="font-display font-semibold text-lg">Salles de bain</h3>
+      <p class="text-sm text-slate mt-2">Douches, céramique et vanités : un espace neuf, clé en main.</p>
+    </div>
+<div class="reveal card-hover bg-white rounded-2xl p-6 border border-sand">
+      <div class="w-12 h-12 rounded-xl bg-amber/10 text-amber grid place-items-center mb-4 font-display font-bold">3</div>
+      <h3 class="font-display font-semibold text-lg">Agrandissements</h3>
+      <p class="text-sm text-slate mt-2">Rallonges et nouveaux espaces, plans et structure inclus.</p>
+    </div>
+<div class="reveal card-hover bg-white rounded-2xl p-6 border border-sand">
+      <div class="w-12 h-12 rounded-xl bg-amber/10 text-amber grid place-items-center mb-4 font-display font-bold">4</div>
+      <h3 class="font-display font-semibold text-lg">Toiture &amp; dalle de béton</h3>
+      <p class="text-sm text-slate mt-2">Réfection de toiture, dalles et travaux extérieurs durables.</p>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white border-y border-sand">
+  <div class="max-w-6xl mx-auto px-5 py-20 grid md:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <p class="text-amber font-semibold text-sm tracking-wide uppercase">Pourquoi nous</p>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-2">Une rénovation, zéro mauvaise surprise</h2>
+      <ul class="mt-8 space-y-5">
+        <li class="flex gap-4"><span class="flex-none w-10 h-10 rounded-lg bg-ink text-amber grid place-items-center font-bold">1</span><div><h4 class="font-semibold">Prix clair, écrit d'avance</h4><p class="text-sm text-slate mt-1">Votre soumission détaillée vous est remise avant le début. Pas d'extras surprises.</p></div></li>
+        <li class="flex gap-4"><span class="flex-none w-10 h-10 rounded-lg bg-ink text-amber grid place-items-center font-bold">2</span><div><h4 class="font-semibold">Échéancier respecté</h4><p class="text-sm text-slate mt-1">Un calendrier clair et des suivis réguliers. On finit ce qu'on a promis.</p></div></li>
+        <li class="flex gap-4"><span class="flex-none w-10 h-10 rounded-lg bg-ink text-amber grid place-items-center font-bold">3</span><div><h4 class="font-semibold">Un seul interlocuteur</h4><p class="text-sm text-slate mt-1">Votre chargé de projet coordonne tous les métiers. Vous parlez à une seule personne.</p></div></li>
+      </ul>
+    </div>
+    <div class="reveal ph rounded-2xl aspect-square flex items-end p-6"><span class="text-white/60 text-sm">[ Photo de votre équipe / chantier ]</span></div>
+  </div>
+</section>
+
+<section id="realisations" class="max-w-6xl mx-auto px-5 py-20 md:py-24">
+  <div class="reveal text-center max-w-2xl mx-auto">
+    <p class="text-amber font-semibold text-sm tracking-wide uppercase">Réalisations</p>
+    <h2 class="font-display font-bold text-3xl md:text-4xl mt-2">Avant → Après</h2>
+    <p class="text-slate mt-4">Vos projets récents, mis en valeur. (Vos vraies photos remplaceront ces exemples.)</p>
+  </div>
+  <div class="grid md:grid-cols-3 gap-5 mt-12">
+    <div class="reveal card-hover rounded-2xl overflow-hidden border border-sand bg-white">
+      <div class="grid grid-cols-2">
+        <div class="ph aspect-[4/3] grid place-items-center"><span class="bg-black/40 text-white text-xs px-2 py-1 rounded">AVANT</span></div>
+        <div class="ph after aspect-[4/3] grid place-items-center"><span class="bg-black/40 text-white text-xs px-2 py-1 rounded">APRÈS</span></div>
+      </div>
+      <div class="p-4"><h4 class="font-semibold">Cuisine — Longueuil</h4><p class="text-sm text-slate">Vos vraies photos ici</p></div>
+    </div>
+<div class="reveal card-hover rounded-2xl overflow-hidden border border-sand bg-white">
+      <div class="grid grid-cols-2">
+        <div class="ph aspect-[4/3] grid place-items-center"><span class="bg-black/40 text-white text-xs px-2 py-1 rounded">AVANT</span></div>
+        <div class="ph after aspect-[4/3] grid place-items-center"><span class="bg-black/40 text-white text-xs px-2 py-1 rounded">APRÈS</span></div>
+      </div>
+      <div class="p-4"><h4 class="font-semibold">Agrandissement — Saint-Hubert</h4><p class="text-sm text-slate">Vos vraies photos ici</p></div>
+    </div>
+<div class="reveal card-hover rounded-2xl overflow-hidden border border-sand bg-white">
+      <div class="grid grid-cols-2">
+        <div class="ph aspect-[4/3] grid place-items-center"><span class="bg-black/40 text-white text-xs px-2 py-1 rounded">AVANT</span></div>
+        <div class="ph after aspect-[4/3] grid place-items-center"><span class="bg-black/40 text-white text-xs px-2 py-1 rounded">APRÈS</span></div>
+      </div>
+      <div class="p-4"><h4 class="font-semibold">Salle de bain — Brossard</h4><p class="text-sm text-slate">Vos vraies photos ici</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="processus" class="bg-ink text-white">
+  <div class="max-w-6xl mx-auto px-5 py-20">
+    <div class="reveal max-w-2xl"><p class="text-amber font-semibold text-sm tracking-wide uppercase">Notre processus</p><h2 class="font-display font-bold text-3xl md:text-4xl mt-2">Simple, du premier appel à la fin des travaux</h2></div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-12">
+      <div class="reveal"><div class="font-display text-amber text-5xl font-bold">01</div><h4 class="font-semibold mt-3">Consultation gratuite</h4><p class="text-sm text-slate-400 mt-2">On visite, on écoute, on mesure. Sans engagement.</p></div>
+      <div class="reveal"><div class="font-display text-amber text-5xl font-bold">02</div><h4 class="font-semibold mt-3">Soumission détaillée</h4><p class="text-sm text-slate-400 mt-2">Un prix clair et un échéancier sous 24-48 h.</p></div>
+      <div class="reveal"><div class="font-display text-amber text-5xl font-bold">03</div><h4 class="font-semibold mt-3">Réalisation</h4><p class="text-sm text-slate-400 mt-2">On exécute proprement, avec des suivis réguliers.</p></div>
+      <div class="reveal"><div class="font-display text-amber text-5xl font-bold">04</div><h4 class="font-semibold mt-3">Livraison</h4><p class="text-sm text-slate-400 mt-2">Inspection finale avec vous, jusqu'à votre satisfaction.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="avis" class="max-w-6xl mx-auto px-5 py-20 md:py-24">
+  <div class="reveal text-center max-w-2xl mx-auto"><p class="text-amber font-semibold text-sm tracking-wide uppercase">Ce que disent nos clients</p><h2 class="font-display font-bold text-3xl md:text-4xl mt-2">Des clients satisfaits, ici</h2><p class="text-slate mt-3 text-sm">(Exemples — vos vrais avis Google s'afficheront ici.)</p></div>
+  <div class="grid md:grid-cols-3 gap-5 mt-12">
+    <div class="reveal bg-white rounded-2xl p-6 border border-sand">
+      <div class="text-amber">★★★★★</div>
+      <p class="mt-3 text-ink2">« Cuisine entièrement refaite, résultat magnifique et fidèle au plan. Très satisfaite. »</p>
+      <p class="text-sm text-slate mt-4 font-medium">Cliente — Longueuil</p>
+    </div>
+<div class="reveal bg-white rounded-2xl p-6 border border-sand">
+      <div class="text-amber">★★★★★</div>
+      <p class="mt-3 text-ink2">« Agrandissement livré dans les délais. Équipe sérieuse et à l'écoute. »</p>
+      <p class="text-sm text-slate mt-4 font-medium">Client — Saint-Hubert</p>
+    </div>
+<div class="reveal bg-white rounded-2xl p-6 border border-sand">
+      <div class="text-amber">★★★★★</div>
+      <p class="mt-3 text-ink2">« Salle de bain transformée en une semaine. Propre et professionnel. »</p>
+      <p class="text-sm text-slate mt-4 font-medium">Cliente — Brossard</p>
+    </div>
+  </div>
+</section>
+
+<section id="soumission" class="bg-white border-t border-sand">
+  <div class="max-w-6xl mx-auto px-5 py-20 grid md:grid-cols-2 gap-12 items-center">
+    <div class="reveal">
+      <p class="text-amber font-semibold text-sm tracking-wide uppercase">Soumission gratuite</p>
+      <h2 class="font-display font-bold text-3xl md:text-4xl mt-2">Recevez votre prix en 24 h</h2>
+      <p class="text-slate mt-4">Décrivez votre projet, on vous rappelle avec une estimation claire. Sans pression, sans engagement.</p>
+      <div class="mt-6 text-sm text-slate">Ou appelez directement : <a href="tel:+15147730709" class="font-semibold text-ink">514 773-0709</a></div>
+    </div>
+    <form class="reveal bg-cream border border-sand rounded-2xl p-6 space-y-4" onsubmit="event.preventDefault(); this.innerHTML='<div class=\'text-center py-10\'><div class=\'text-4xl\'>✅</div><h3 class=\'font-display font-bold text-xl mt-3\'>Merci !</h3><p class=\'text-slate mt-2\'>On vous rappelle sous 24 h.</p></div>';">
+      <div class="grid sm:grid-cols-2 gap-4">
+        <input required placeholder="Nom complet" class="w-full px-4 py-3 rounded-lg border border-sand bg-white focus:outline-none focus:ring-2 focus:ring-amber/40">
+        <input required type="tel" placeholder="Téléphone" class="w-full px-4 py-3 rounded-lg border border-sand bg-white focus:outline-none focus:ring-2 focus:ring-amber/40">
+      </div>
+      <input required type="email" placeholder="Courriel" class="w-full px-4 py-3 rounded-lg border border-sand bg-white focus:outline-none focus:ring-2 focus:ring-amber/40">
+      <textarea rows="3" placeholder="Décrivez votre projet" class="w-full px-4 py-3 rounded-lg border border-sand bg-white focus:outline-none focus:ring-2 focus:ring-amber/40"></textarea>
+      <button class="w-full bg-amber hover:bg-amberd text-white font-semibold py-3.5 rounded-lg transition shadow-lg shadow-amber/30">Obtenir ma soumission gratuite</button>
+    </form>
+  </div>
+</section>
+
+<footer class="bg-ink text-slate-400">
+  <div class="max-w-6xl mx-auto px-5 py-12 grid sm:grid-cols-2 md:grid-cols-3 gap-8 text-sm">
+    <div><div class="flex items-center gap-2 font-display font-bold text-lg text-white"><span class="inline-grid place-items-center w-8 h-8 rounded-lg bg-white/10 text-amber">BR</span>Rénovation Beau-Rêve</div><p class="mt-3">Rénovation résidentielle — Longueuil · Rive-Sud · Grand Montréal.</p></div>
+    <div><h5 class="text-white font-semibold mb-3">Services</h5><ul class="space-y-1.5"><li>Cuisines</li><li>Salles de bain</li><li>Agrandissements</li><li>Toiture &amp; dalle de béton</li></ul></div>
+    <div><h5 class="text-white font-semibold mb-3">Contact</h5><ul class="space-y-1.5"><li><a href="tel:+15147730709" class="hover:text-amber">514 773-0709</a></li><li>Soumission gratuite en 24 h</li></ul></div>
+  </div>
+  <div class="border-t border-white/10"><div class="max-w-6xl mx-auto px-5 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs"><span>© 2026 Rénovation Beau-Rêve. Tous droits réservés.</span><span>Nouvelle version conçue par <b class="text-white">Boréal Studio</b> · Des sites web qui font vendre.</span></div></div>
+</footer>
+
+<script>const io=new IntersectionObserver((es)=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});document.querySelectorAll('.reveal').forEach(el=>io.observe(el));</script>
+</body>
+</html>
